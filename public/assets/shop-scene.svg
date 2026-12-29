@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" role="img" aria-label="Illustration of a small shop connected to an online storefront">
+<defs>
+ <pattern id="tiles" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#778047" stroke-opacity=".23"/></pattern>
+ <pattern id="awning" width="38" height="1" patternUnits="userSpaceOnUse"><rect width="19" height="1" fill="#7e2a25"/><rect x="19" width="19" height="1" fill="#e9c778"/></pattern>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#dce4bd"/><stop offset="1" stop-color="#a4b17c"/></linearGradient>
+</defs>
+<rect width="560" height="390" fill="#e3e6cb"/>
+<rect width="560" height="390" fill="url(#tiles)"/>
+<circle cx="283" cy="185" r="152" fill="#d3d9ad"/>
+<path d="M40 312H519M69 327H491" stroke="#a9b183" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="281" cy="312" rx="203" ry="16" fill="#9aa371" opacity=".38"/>
+<!-- shop structure -->
+<path d="M113 153L397 153 425 139 143 139Z" fill="#a4ad73" stroke="#343a18" stroke-width="2"/>
+<path d="M397 153L425 139V285L397 307Z" fill="#879354" stroke="#343a18" stroke-width="2"/>
+<rect x="113" y="151" width="284" height="156" rx="2" fill="#f6f1e4" stroke="#343a18" stroke-width="2.5"/>
+<rect x="126" y="183" width="150" height="97" rx="3" fill="url(#glass)" stroke="#343a18" stroke-width="2"/>
+<path d="M132 191L172 191 132 239ZM205 191H225L151 277H134Z" fill="#f6f1e4" opacity=".48"/>
+<path d="M130 251H273" stroke="#626c38" stroke-width="3"/>
+<!-- products on shelf -->
+<g stroke="#5b662b" stroke-width="1.5">
+ <path d="M139 228H160L157 249H142Z" fill="#c8a24a"/><path d="M145 228V220H154V228" fill="none"/>
+ <path d="M168 221H188L186 249H170Z" fill="#f6f1e4"/><path d="M173 221V215H183V221" fill="none"/>
+ <path d="M196 232H215L213 249H198Z" fill="#7e2a25"/>
+ <path d="M226 219H248L245 249H229Z" fill="#c8a24a"/>
+ <path d="M232 219V211H242V219" fill="none"/>
+</g>
+<rect x="290" y="183" width="91" height="124" rx="3" fill="#5b662b" stroke="#343a18" stroke-width="2"/>
+<rect x="301" y="194" width="68" height="76" rx="3" fill="url(#glass)" stroke="#343a18" stroke-width="2"/>
+<path d="M307 200H333L307 232Z" fill="#f6f1e4" opacity=".6"/>
+<circle cx="371" cy="281" r="3" fill="#c8a24a"/>
+<rect x="115" y="287" width="164" height="18" fill="#d6c9a7"/>
+<path d="M108 147L124 114H397L413 147Z" fill="url(#awning)" stroke="#343a18" stroke-width="2.5"/>
+<path d="M108 147H413V160Q404 176 394 160Q384 176 374 160Q364 176 354 160Q344 176 334 160Q324 176 314 160Q304 176 294 160Q284 176 274 160Q264 176 254 160Q244 176 234 160Q224 176 214 160Q204 176 194 160Q184 176 174 160Q164 176 154 160Q144 176 134 160Q120 176 108 160Z" fill="#7e2a25" stroke="#343a18" stroke-width="2"/>
+<rect x="164" y="82" width="185" height="39" rx="6" fill="#5b662b" stroke="#343a18" stroke-width="2"/>
+<text x="256" y="107" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="2" fill="#f6f1e4">SARI SARI SHOP</text>
+<!-- plants -->
+<g stroke="#343a18" stroke-width="2" stroke-linejoin="round">
+ <path d="M79 281H104L100 309H84Z" fill="#a65b40"/>
+ <path d="M92 281Q69 258 78 241Q92 247 92 270Q96 239 110 235Q117 254 94 280" fill="#5b662b"/>
+ <path d="M433 291H458L455 311H437Z" fill="#c8a24a"/>
+ <path d="M446 290Q424 271 430 258Q444 260 447 281Q451 254 465 251Q468 269 448 290" fill="#68763b"/>
+</g>
+<!-- connection path -->
+<path d="M402 105Q448 82 472 125" fill="none" stroke="#7e2a25" stroke-width="2.5" stroke-dasharray="5 5"/>
+<circle cx="402" cy="105" r="4" fill="#7e2a25"/>
+<!-- online order card -->
+<g transform="translate(405 119) rotate(5)">
+ <rect x="3" y="5" width="126" height="105" rx="12" fill="#343a18" opacity=".17"/>
+ <rect width="126" height="105" rx="12" fill="#f9f6ec" stroke="#343a18" stroke-width="2"/>
+ <rect x="12" y="13" width="25" height="25" rx="7" fill="#5b662b"/>
+ <path d="M19 25l5 5 8-10" fill="none" stroke="#f6f1e4" stroke-width="2.5" stroke-linecap="round"/>
+ <text x="12" y="57" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#343a18">New order</text>
+ <rect x="12" y="68" width="77" height="6" rx="3" fill="#b6bf91"/>
+ <rect x="12" y="81" width="51" height="6" rx="3" fill="#d8d3bd"/>
+</g>
+<!-- small sparkle -->
+<g stroke="#c8a24a" stroke-width="3" stroke-linecap="round"><path d="M79 100v18m-9-9h18M466 53v14m-7-7h14"/></g>
+</svg>
