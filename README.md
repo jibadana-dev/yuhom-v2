@@ -17,3 +17,7 @@ Inquiries are stored as JSON files under data/inquiries. Use persistent storage 
 ## Checks
 
 Run npm test for the automated server checks. The calculator and estimates are illustrative and do not guarantee sales or final prices. Update the sample ranges in public/app.js when approved pricing is available.
+
+## Social profiles
+
+Edit the `url` values in `public/social-links.js` to add your full HTTPS profile links. Empty entries appear as “Soon” and cannot be clicked. Remove any platforms you do not use.
